@@ -43,7 +43,9 @@ The Online School Bus Attendance System is a web-based application designed to t
    ## TEST DATABASE OF ONLINE BUS ATTENDANCE SYSTEM
    <img width="1892" height="980" alt="Screenshot 2026-11-25 153138" src="https://github.com/user-attachments/assets/5cdc46dd-e68a-4379-bc40-48cd9f41e305" />
 
-   
+   ## TEST TO SEND A MESSAGE
+   <img width="1626" height="896" alt="Screenshot 2026-11-25 165743" src="https://github.com/user-attachments/assets/163a5d93-b49a-4990-bbc9-056b91b1350f" />
+
 
 ### Step 3: Database Configuration
 1. Open `config/database.php`.
