@@ -37,6 +37,10 @@ The Online School Bus Attendance System is a web-based application designed to t
 2. Create a new database named: `school_bus_attendance` (Collation: `utf8mb4_general_ci`).
 3. Select the database, go to the **SQL** tab, and run the code from `database/schema.sql`.
 4. Run the code from `database/seed.sql` to insert sample data.
+   ## TEST OF ONLINE BUS ATTENDANCE SYSTEM
+   ## LOGIN VALIDATION
+   <img width="942" height="891" alt="Screenshot 2026-11-25 153018" src="https://github.com/user-attachments/assets/68cfe8ff-d61a-4849-adf2-33dba7e4845e" />
+
 
 ### Step 3: Database Configuration
 1. Open `config/database.php`.
@@ -50,6 +54,6 @@ $password = '';
 # BIT-Y3-G2--224006240---OSBS-
    Online School Bus Attendance System helps  Drivers mark student boarding/alighting; parents view logs
 
-<img width="942" height="891" alt="Screenshot 2026-11-25 153018" src="https://github.com/user-attachments/assets/6ba09d3e-12b6-4b49-a44e-d27b8fa0ef04" />
+
 
 
