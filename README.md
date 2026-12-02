@@ -38,7 +38,7 @@ The Online School Bus Attendance System is a web-based application designed to t
 3. Select the database, go to the **SQL** tab, and run the code from `database/schema.sql`.
 4. Run the code from `database/seed.sql` to insert sample data.
    ## TEST OF ONLINE BUS ATTENDANCE SYSTEM
-   ## LOGIN VALIDATION
+   ## INVALID LOGIN VALIDATION
    <img width="942" height="891" alt="Screenshot 2026-11-25 153018" src="https://github.com/user-attachments/assets/68cfe8ff-d61a-4849-adf2-33dba7e4845e" />
 
 
