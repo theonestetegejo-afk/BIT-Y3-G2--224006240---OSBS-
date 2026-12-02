@@ -41,6 +41,8 @@ The Online School Bus Attendance System is a web-based application designed to t
    ## INVALID LOGIN VALIDATION
    <img width="942" height="891" alt="Screenshot 2026-11-25 153018" src="https://github.com/user-attachments/assets/68cfe8ff-d61a-4849-adf2-33dba7e4845e" />
    ## TEST DATABASE OF ONLINE BUS ATTENDANCE SYSTEM
+   <img width="1892" height="980" alt="Screenshot 2026-11-25 153138" src="https://github.com/user-attachments/assets/5cdc46dd-e68a-4379-bc40-48cd9f41e305" />
+
    
 
 ### Step 3: Database Configuration
