@@ -50,3 +50,6 @@ $password = '';
 # BIT-Y3-G2--224006240---OSBS-
    Online School Bus Attendance System helps  Drivers mark student boarding/alighting; parents view logs
 
+<img width="942" height="891" alt="Screenshot 2026-11-25 153018" src="https://github.com/user-attachments/assets/6ba09d3e-12b6-4b49-a44e-d27b8fa0ef04" />
+
+
