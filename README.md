@@ -1,3 +1,4 @@
+
 # Online School Bus Attendance System
 
 **Course:** University of Rwanda - BIT Level 3  
@@ -45,3 +46,7 @@ $host = 'localhost';
 $dbname = 'school_bus_attendance';
 $username = 'root';
 $password = ''; 
+
+# BIT-Y3-G2--224006240---OSBS-
+   Online School Bus Attendance System helps  Drivers mark student boarding/alighting; parents view logs
+
